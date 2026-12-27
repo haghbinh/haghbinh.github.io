@@ -12,6 +12,7 @@
   --muted: light-dark(#53636c, #a5b5bd);
   --head: light-dark(#0b4c6e, #8fcbe6);
   --link: light-dark(#0b5f87, #7cc4e4);
+  --accent: light-dark(#2f9fc9, #3c93bb);
   --rule: light-dark(#d5dde1, #2c3c45);
   --bar: light-dark(#0b4c6e, #0b3d58);
 }
@@ -57,8 +58,13 @@ h2 { font-size: 22px; line-height: 1.5; color: var(--head); border-bottom: 2px s
 .cols > div > section:first-child h2 { margin-top: 0; }
 h3 { font-size: 16px; line-height: 1.6; }
 .note { color: var(--muted); font-size: 15px; }
-.courses li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 24px; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--rule); }
+.courses li { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; gap: 0 20px; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--rule); }
 .courses h3 { font-size: 18px; }
+.icon { width: 72px; height: 54px; display: block; }
+.icon .l { fill: none; stroke: var(--muted); stroke-width: 2.4; }
+.icon .f { fill: var(--head); }
+.icon .o { fill: var(--muted); }
+.icon .a { fill: var(--accent); }
 .papers li { display: grid; grid-template-columns: 64px minmax(0, 1fr); padding-block: 12px; border-bottom: 1px solid var(--rule); line-height: 1.5; }
 .papers .year { color: var(--head); font-weight: 700; }
 .papers a { font-weight: 650; text-decoration: none; }
@@ -83,7 +89,9 @@ footer a { color: #fff; font-size: 24px; font-weight: 700; }
   .intro img { width: 170px; }
   h1 { font-size: 32px; }
   .facts { display: block; }
-  .courses li { grid-template-columns: minmax(0, 1fr); }
+  .courses li { grid-template-columns: 60px minmax(0, 1fr); gap: 0 16px; align-items: start; }
+  .courses .links { grid-column: 2; }
+  .icon { width: 60px; height: 45px; margin-top: 6px; }
   .papers li { grid-template-columns: 52px minmax(0, 1fr); }
   nav { gap: 22px; }
   .uni { gap: 12px; }
