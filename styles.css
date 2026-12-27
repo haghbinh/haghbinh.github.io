@@ -30,16 +30,13 @@ a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
 .wide { padding-inline: max(16px, 5vw, calc(50vw - 568px)); }
 
-/* University strip and navigation */
-.uni { display: flex; align-items: center; gap: 16px; padding-block: 12px; }
-.uni img { width: 56px; height: 62px; flex: none; }
-.uni b { color: var(--head); font-size: 17px; }
-.uni span { display: block; color: var(--muted); font-size: 14px; line-height: 1.5; }
-.uni .lang { margin-inline-start: auto; flex: none; min-height: 44px; display: flex; align-items: center; }
-nav { background: var(--bar); display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
-nav a { color: #fff; flex: none; min-height: 48px; display: flex; align-items: center; text-decoration: none; }
-nav a:hover { text-decoration: underline; }
-nav a:focus-visible { outline-color: #fff; outline-offset: -4px; }
+/* Navigation */
+.bar { background: var(--bar); display: flex; align-items: center; gap: 20px; }
+nav { flex: 1; display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+.bar a { color: #fff; flex: none; min-height: 52px; display: flex; align-items: center; text-decoration: none; }
+.bar a:hover { text-decoration: underline; }
+.bar a:focus-visible { outline-color: #fff; outline-offset: -4px; }
+.bar .lang { font-weight: 700; }
 
 /* Introduction */
 .intro { display: grid; grid-template-columns: 230px minmax(0, 1fr) 290px; gap: 44px; padding-block: 44px 28px; align-items: start; }
@@ -85,12 +82,10 @@ footer a { color: #fff; font-size: 24px; font-weight: 700; }
   .cols > div + div section:first-child h2 { margin-top: 28px; }
 }
 @media (max-width: 600px) {
-  .uni { gap: 12px; }
-  .uni img { width: 44px; height: 48px; }
-  .uni b { font-size: 16px; }
-  .uni span { font-size: 13px; }
+  .bar { gap: 12px; }
   nav { gap: 0; justify-content: space-between; }
-  nav a { padding-inline: 7px; font-size: 15px; }
+  .bar a { font-size: 14px; }
+  nav a { padding-inline: 5px; }
   nav a:first-child { padding-inline-start: 0; }
   nav a:last-child { padding-inline-end: 0; }
 
@@ -114,11 +109,4 @@ footer a { color: #fff; font-size: 24px; font-weight: 700; }
   .side li a { display: inline-block; padding-block: 6px; }
   footer { padding-block: 28px; }
 }
-@media (max-width: 370px) {
-  nav a { padding-inline: 4px; font-size: 14px; }
-}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-.logo { filter: var(--logo, none); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --logo: brightness(0) invert(1); } }
-:root[data-theme="dark"] { --logo: brightness(0) invert(1); }
